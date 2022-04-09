@@ -1,1 +1,1 @@
-Welcome to the map-fixes wiki!
+This repository is a tracker for current and soon-to-be updated map fixes. This wiki is mainly for maintainers to learn or remind themselves how to do stuff around here, if any reader is confused about anything that hasn't been said in the front page, said readers can direct message insyri on Discord on the [StrafesNET](https://discord.gg/Fw8E75X) server.
