@@ -1,1 +1,1 @@
-Report a bug report here or on the official issue tracker at [issues.strafes.net](https://issues.strafes.net/client/index.php#/folders/14/issues).
+Report a bug report [here](https://github.com/rsource-open-source/map-fixes/discussions) or on the official issue tracker at [issues.strafes.net](https://issues.strafes.net/client/index.php#/folders/14/issues).
