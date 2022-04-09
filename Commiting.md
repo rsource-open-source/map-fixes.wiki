@@ -8,7 +8,13 @@ The following is a graph that represents the structure.
 .github
 [map]
 └── [bug]
+    ├── bug.md
+    └── map.bug.rbxl
 staging
+└── [bug]
+    ├── bug.md
+    └── map.bug.rbxl
+pending
 └── [map.bug].md
 README.md
 ```
