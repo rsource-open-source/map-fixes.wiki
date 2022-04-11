@@ -3,9 +3,9 @@ In the past, fixing maps would be used via the map fixing hub, which was general
 
 ## Beginner Resources
 If you are not familiar with Git or GitHub, we recommend going through a quick overview at the following links:
-- [*`lab.github.com/githubtraining/introduction-to-github`*](https://lab.github.com/githubtraining/introduction-to-github)
-- [*`lab.github.com/githubtraining/communicating-using-markdown`*](https://lab.github.com/githubtraining/communicating-using-markdown)
-- [*`docs.github.com/en/get-started/quickstart/communicating-on-github`*](https://docs.github.com/en/get-started/quickstart/communicating-on-github)
+- [`lab.github.com/githubtraining/introduction-to-github`](https://lab.github.com/githubtraining/introduction-to-github)
+- [`lab.github.com/githubtraining/communicating-using-markdown`](https://lab.github.com/githubtraining/communicating-using-markdown)
+- [`docs.github.com/en/get-started/quickstart/communicating-on-github`](https://docs.github.com/en/get-started/quickstart/communicating-on-github)
 
 # Starting a Map Fix
 Maintainers and users can create tracking issues for map fixes, it *is* optional, since some map fixes can be fixed in a minute, but as long as the publishing commit is detailed, nothing matters all too much. (If you're going to make an issue, you might as well continue the tidiness.)
