@@ -6,6 +6,8 @@ Maintainers learn how to use the repository functions (GitHub Actions) to reques
 
 # Finding the Map
 
+These are two given ways of finding maps.
+
 ## The Traditional Way
 
 There are multiple ways to find a map and load it into Roblox Studio, the traditional way of doing this is either loading the Roblox file format in Studio by dragging it or looking for the published uncopylocked model in the Toolbox. But there are flaws in these processes:
